@@ -1,0 +1,1 @@
+module.exports={content:['./app/**/*.js','./components/**/*.js'],theme:{extend:{colors:{ivory:'#F5F1EA',champagne:'#D9CCBA',beige:'#EEE8DE',taupe:'#827566',charcoal:'#292722'},fontFamily:{name:['Cormorant Garamond','serif'],head:['Playfair Display','serif'],body:['Inter','sans-serif']}}}}
